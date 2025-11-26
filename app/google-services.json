@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "118596881160",
+    "project_id": "adocaopet-e6c27",
+    "storage_bucket": "adocaopet-e6c27.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:118596881160:android:6c6e24f6a78fad736efabd",
+        "android_client_info": {
+          "package_name": "com.thiagowyse.adocaopet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJMSIUYMM-v1SUuHQJgPAzJ3FCYGCRVvM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
